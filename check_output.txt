@@ -1,0 +1,25 @@
+$ python3 -ISB budget.py
+field bounds 9.207849887183935 44.08573865952772
+node max and opening integral bounds 0.0241724340160799 0.6054396979375652
+single leakage, Taylor, Chebyshev, trace bounds 1.093610815e-20 7.121976215e-22 1.296143078e-19 3.990082848e-19
+budget insufficient (106, 14, 96)
+budget insufficient (128, 10, 96)
+budget insufficient (128, 14, 94)
+PASS
+
+$ python3 -B cold.py
+orders 190 160 mass [0.4562055109815058554722500 +/- 8.13e-26] norm [0.6754298712534898359625502 +/- 7.37e-26]
+PASS
+
+$ python3 -B cold.py 210 185 320
+orders 210 185 mass [0.45620551098150585547225000844669 +/- 7.42e-33] norm [0.67542987125348983596255021974766 +/- 3.95e-33]
+PASS
+
+$ python3 -ISB pairs.py
+511 words, alternating four-letter crossing 153/50
+PASS
+
+$ python3 -B direct.py
+400 mass 0.4562055109815 wrong double heat 0.405216831
+800 mass 0.4562055109815 wrong double heat 0.405216831
+PASS
